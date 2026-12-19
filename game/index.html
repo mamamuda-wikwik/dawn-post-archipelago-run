@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawn Post — Archipelago Run</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Dawn Post flight game canvas"></canvas>
+
+  <section id="titleCard" class="card">
+    <p class="kicker">✉ THE MORNING MAIL MUST FLY</p>
+    <h1>DAWN&nbsp;POST</h1>
+    <p class="sub">Archipelago Run</p>
+    <p class="brief">Thread eight glowing post-rings over the waking islands,
+      then grease the little mail plane onto Runway 09 before the kettle boils.</p>
+    <div class="difficulty" role="group" aria-label="Difficulty">
+      <button data-diff="calm" class="diff">🌅 Calm dawn</button>
+      <button data-diff="breezy" class="diff selected">🍃 Breezy</button>
+      <button data-diff="gale" class="diff">🌬 Gale run</button>
+    </div>
+    <button id="startBtn">▶&nbsp; Start the mail run</button>
+    <ul class="keys">
+      <li><b>← →</b> or <b>A D</b> bank</li>
+      <li><b>↑ ↓</b> climb / descend</li>
+      <li><b>W S</b> throttle</li>
+      <li><b>Mouse drag</b> steer</li>
+      <li><b>C</b> cockpit view</li>
+      <li><b>P</b> pause · <b>M</b> mute · <b>R</b> restart</li>
+    </ul>
+  </section>
+
+  <section id="endCard" class="card hidden">
+    <p class="kicker" id="endKicker">DELIVERY COMPLETE</p>
+    <h2 id="endTitle">Mail delivered!</h2>
+    <p class="brief" id="endText"></p>
+    <div id="scoreTable"></div>
+    <button id="againBtn">↻&nbsp; Fly it again</button>
+  </section>
+
+  <div id="pauseCard" class="card small hidden">
+    <h2>Paused</h2>
+    <p class="brief">The post can wait a moment.<br>Press <b>P</b> to fly on.</p>
+  </div>
+
+  <div id="toast" aria-live="polite"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
